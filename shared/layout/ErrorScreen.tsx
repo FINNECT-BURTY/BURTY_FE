@@ -37,7 +37,7 @@ export function ErrorScreen({
       <section className="flex flex-1 flex-col items-center px-7 pt-32 text-center">
         <div
           aria-hidden="true"
-          className="flex size-[72px] items-center justify-center rounded-full bg-yellow-400 text-[42px] font-bold leading-none text-background"
+          className="flex size-[calc(var(--font-scale)*72px)] items-center justify-center rounded-full bg-yellow-400 text-[length:calc(var(--font-scale)*42px)] font-bold leading-none text-background"
         >
           !
         </div>

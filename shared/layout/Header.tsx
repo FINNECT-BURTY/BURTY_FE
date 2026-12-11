@@ -52,7 +52,7 @@ export function HeaderIconButton({
   return (
     <button
       {...props}
-      className={`flex size-10 items-center justify-center text-grayscale-1000 ${className}`}
+      className={`-m-0.5 flex size-11 items-center justify-center text-grayscale-1000 ${className}`}
       type={type}
     >
       <Image

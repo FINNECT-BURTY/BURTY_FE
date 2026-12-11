@@ -11,7 +11,7 @@ export function MainHeader() {
       rightSlot={
         <Link
           aria-label="알림 보기"
-          className="flex size-10 items-center justify-center"
+          className="-m-0.5 flex size-11 items-center justify-center"
           href="/notifications"
         >
           <Image
