@@ -105,7 +105,7 @@ export function DisplaySettingsScreen() {
                   >
                     {option.label}
                   </span>
-                  <span className="text-caption shrink-0 text-grayscale-600">
+                  <span className="text-caption shrink-0 text-grayscale-700">
                     {isSelected ? "선택됨" : ""}
                   </span>
                 </button>
@@ -146,7 +146,7 @@ export function DisplaySettingsScreen() {
         </section>
 
         {saveError ? (
-          <p className="text-body-md text-red" role="alert">
+          <p className="text-body-md text-red-text" role="alert">
             {saveError}
           </p>
         ) : null}

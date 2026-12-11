@@ -59,7 +59,7 @@ export function TermsScreen() {
               <span className="text-title-sm min-w-0 truncate text-grayscale-1000">
                 {doc.title}
               </span>
-              <span className="text-caption shrink-0 text-grayscale-600">
+              <span className="text-caption shrink-0 text-grayscale-700">
                 {doc.required ? "필수" : "선택"}
               </span>
             </button>

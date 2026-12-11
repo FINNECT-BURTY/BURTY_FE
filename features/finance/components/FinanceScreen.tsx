@@ -256,7 +256,7 @@ function ScheduleRow({
     >
       <div className="min-w-0">
         {isRisk ? (
-          <p className="text-caption mb-2 text-red">위험 발생 예정</p>
+          <p className="text-caption mb-2 text-red-text">위험 발생 예정</p>
         ) : null}
         <h3 className="text-title-xs truncate text-grayscale-1000">
           {schedule.label}
@@ -272,7 +272,7 @@ function ScheduleRow({
       */}
       <p
         className={`text-body-md tabular-nums shrink-0 ${
-          direction === "in" ? "text-green" : "text-grayscale-1000"
+          direction === "in" ? "text-green-text" : "text-grayscale-1000"
         }`}
       >
         {formatSignedWon(amount)}

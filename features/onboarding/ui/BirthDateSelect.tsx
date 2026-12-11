@@ -23,7 +23,7 @@ export function BirthDateSelect({
     <span className="relative block">
       <select
         aria-label={ariaLabel}
-        className={`${selectClassName} ${value ? "" : "text-grayscale-500"}`}
+        className={`${selectClassName} ${value ? "" : "text-grayscale-700"}`}
         onChange={(event) => onChange(event.target.value)}
         value={value}
       >

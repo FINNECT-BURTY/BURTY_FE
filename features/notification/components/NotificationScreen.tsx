@@ -76,7 +76,7 @@ export function NotificationScreen() {
               <section>
                 <h2 className="text-title-sm text-grayscale-1000">
                   새 알림
-                  <span className="text-body-md ml-1.5 text-grayscale-600">
+                  <span className="text-body-md ml-1.5 text-grayscale-700">
                     {unread.length}
                   </span>
                 </h2>
@@ -148,7 +148,7 @@ function NotificationList({
                 {label ? (
                   <span
                     className={`text-caption block ${
-                      isMuted ? "text-grayscale-600" : "text-orange"
+                      isMuted ? "text-grayscale-700" : "text-orange-text"
                     }`}
                   >
                     {label}
@@ -168,7 +168,7 @@ function NotificationList({
                 ) : null}
               </span>
 
-              <span className="text-caption shrink-0 text-grayscale-600">
+              <span className="text-caption shrink-0 text-grayscale-700">
                 {item.sentAt ? formatRelativeTime(item.sentAt) : ""}
               </span>
             </Wrapper>

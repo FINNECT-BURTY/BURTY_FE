@@ -99,7 +99,7 @@ export function SolutionScreen() {
 
               {/* 규제상 필요한 경계 문구. 서버가 준 그대로 노출한다. */}
               {action.advisoryBoundary ? (
-                <p className="text-caption mt-3 text-center text-grayscale-600">
+                <p className="text-caption mt-3 text-center text-grayscale-700">
                   {action.advisoryBoundary}
                 </p>
               ) : null}

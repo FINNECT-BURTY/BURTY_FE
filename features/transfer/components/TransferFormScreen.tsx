@@ -149,7 +149,7 @@ export function TransferFormScreen() {
         )}
 
         {submitError ? (
-          <p className="text-body-md mt-4 text-red" role="alert">
+          <p className="text-body-md mt-4 text-red-text" role="alert">
             {submitError}
           </p>
         ) : null}
@@ -253,7 +253,7 @@ function FormPanel({
           </p>
         ) : null}
         {overLimit && limit !== null ? (
-          <p className="text-body-md mt-1 text-red" role="alert">
+          <p className="text-body-md mt-1 text-red-text" role="alert">
             하루 한도 {formatWon(limit)}을 넘었어요
           </p>
         ) : null}
@@ -304,7 +304,7 @@ function ConfirmPanel({
         ) : null}
       </dl>
 
-      <p className="text-caption mt-6 text-center text-grayscale-600">
+      <p className="text-caption mt-6 text-center text-grayscale-700">
         보내기를 누르면 생체인증을 거쳐 즉시 이체돼요
       </p>
     </section>
@@ -336,7 +336,7 @@ function Field({
 }
 
 const inputClassName =
-  "text-body-lg h-13 w-full rounded-2xl border border-grayscale-200 bg-background px-4 text-grayscale-1000 placeholder:text-grayscale-400 focus:border-grayscale-1000";
+  "text-body-lg h-13 w-full rounded-2xl border border-grayscale-200 bg-background px-4 text-grayscale-1000 placeholder:text-grayscale-700 focus:border-grayscale-1000";
 
 /** 입력에서 숫자만 남긴다. 쉼표를 지우지 않으면 1,000 이 NaN 이 된다. */
 function parseAmount(text: string): number {

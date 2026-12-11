@@ -79,7 +79,7 @@ export function FixedExpenseScreen() {
                 <p className="text-title-sm truncate text-grayscale-1000">
                   {schedule.label}
                 </p>
-                <p className="text-caption mt-0.5 text-grayscale-600">
+                <p className="text-caption mt-0.5 text-grayscale-700">
                   매월 {schedule.dayOfMonth}일
                 </p>
               </div>
@@ -87,7 +87,7 @@ export function FixedExpenseScreen() {
               <div className="flex shrink-0 items-center gap-3">
                 <p
                   className={`text-body-md tabular-nums ${
-                    direction === "in" ? "text-green" : "text-grayscale-1000"
+                    direction === "in" ? "text-green-text" : "text-grayscale-1000"
                   }`}
                 >
                   {formatSignedWon(signedScheduleAmount(schedule))}
@@ -110,7 +110,7 @@ export function FixedExpenseScreen() {
       </ul>
 
       {removeError ? (
-        <p className="text-body-md mt-4 text-red" role="alert">
+        <p className="text-body-md mt-4 text-red-text" role="alert">
           {removeError}
         </p>
       ) : null}

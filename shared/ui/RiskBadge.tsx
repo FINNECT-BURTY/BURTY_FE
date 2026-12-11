@@ -21,9 +21,9 @@ const labels: Record<RiskLevel, string> = {
  * 금액보다 먼저 읽혀 시선 순서가 뒤집힌다.
  */
 const toneClassNames: Record<RiskLevel, string> = {
-  GREEN: "bg-green/10 text-green",
-  RED: "bg-red/10 text-red",
-  YELLOW: "bg-orange/10 text-orange",
+  GREEN: "bg-green/10 text-green-text",
+  RED: "bg-red/10 text-red-text",
+  YELLOW: "bg-orange/10 text-orange-text",
 };
 
 export function normalizeRiskLevel(value: string | null | undefined): RiskLevel {

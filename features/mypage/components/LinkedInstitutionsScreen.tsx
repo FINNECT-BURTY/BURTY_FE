@@ -140,7 +140,7 @@ export function LinkedInstitutionsScreen() {
                   </p>
                   <p
                     className={`text-caption mt-0.5 ${
-                      needsRelink ? "text-red" : "text-grayscale-600"
+                      needsRelink ? "text-red-text" : "text-grayscale-700"
                     }`}
                   >
                     {describeLink(institution)}
@@ -177,7 +177,7 @@ export function LinkedInstitutionsScreen() {
       )}
 
       {unlinkError ? (
-        <p className="text-body-md mt-4 text-red" role="alert">
+        <p className="text-body-md mt-4 text-red-text" role="alert">
           {unlinkError}
         </p>
       ) : null}
@@ -212,7 +212,7 @@ export function LinkedInstitutionsScreen() {
       )}
 
       {connectError ? (
-        <p className="text-body-md mt-4 text-red" role="alert">
+        <p className="text-body-md mt-4 text-red-text" role="alert">
           {connectError}
         </p>
       ) : null}

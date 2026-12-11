@@ -193,12 +193,12 @@ export function PrivacyScreen() {
         />
 
         {message ? (
-          <p className="text-body-md mt-3 text-green" role="status">
+          <p className="text-body-md mt-3 text-green-text" role="status">
             {message}
           </p>
         ) : null}
         {error ? (
-          <p className="text-body-md mt-3 text-red" role="alert">
+          <p className="text-body-md mt-3 text-red-text" role="alert">
             {error}
           </p>
         ) : null}
@@ -221,7 +221,7 @@ function WithdrawnView({
           "직접 식별정보는 즉시 파기되었습니다."}
       </p>
       {result.retentionUntil && result.retentionUntil !== "null" ? (
-        <p className="text-caption text-grayscale-600">
+        <p className="text-caption text-grayscale-700">
           법정 보존 기록은 {result.retentionUntil} 이후 자동 파기됩니다
         </p>
       ) : null}

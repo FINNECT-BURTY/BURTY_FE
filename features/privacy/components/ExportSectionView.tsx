@@ -41,7 +41,7 @@ function ValueView({ value }: Readonly<{ value: unknown }>) {
       <dl className="space-y-1">
         {Object.entries(value).map(([key, entry]) => (
           <div className="flex items-start justify-between gap-3" key={key}>
-            <dt className="text-caption shrink-0 text-grayscale-600">
+            <dt className="text-caption shrink-0 text-grayscale-700">
               {fieldLabels[key] ?? key}
             </dt>
             <dd className="text-body-md min-w-0 break-all text-right text-grayscale-1000">

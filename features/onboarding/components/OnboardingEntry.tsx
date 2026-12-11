@@ -127,7 +127,7 @@ export function OnboardingEntry() {
         {emailLoginError ? (
           <p
             aria-live="polite"
-            className="text-caption mt-3 text-center text-red"
+            className="text-caption mt-3 text-center text-red-text"
             role="alert"
           >
             {emailLoginError}
