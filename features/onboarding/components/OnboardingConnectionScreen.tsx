@@ -43,7 +43,7 @@ export function OnboardingConnectionScreen({
               className="flex h-16 items-center gap-4 rounded-2xl bg-yellow-200 px-5 text-left"
               key={label}
             >
-              <span className="flex size-4 items-center justify-center rounded-full bg-yellow-400 text-[10px] font-bold text-background">
+              <span className="flex size-[calc(var(--font-scale)*16px)] items-center justify-center rounded-full bg-yellow-400 text-[length:calc(var(--font-scale)*10px)] font-bold text-background">
                 ✓
               </span>
               <span className="text-body-md text-grayscale-1000">{label}</span>
