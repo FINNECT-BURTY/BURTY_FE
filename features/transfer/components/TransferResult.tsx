@@ -30,10 +30,10 @@ const outcomeIcons: Record<TransferOutcome, string> = {
 };
 
 const outcomeToneClassNames: Record<TransferOutcome, string> = {
-  completed: "text-green",
+  completed: "text-green-text",
   pending: "text-grayscale-900",
-  rejected: "text-red",
-  unknown: "text-orange",
+  rejected: "text-red-text",
+  unknown: "text-orange-text",
 };
 
 /**
@@ -107,13 +107,13 @@ export function TransferResult({
         ) : null}
 
         {transfer?.transferId ? (
-          <p className="text-caption mt-6 break-all text-grayscale-600">
+          <p className="text-caption mt-6 break-all text-grayscale-700">
             거래번호 {transfer.transferId}
           </p>
         ) : null}
 
         {transfer?.familyNotified ? (
-          <p className="text-caption mt-1 text-grayscale-600">
+          <p className="text-caption mt-1 text-grayscale-700">
             보호자에게 알림을 보냈어요
           </p>
         ) : null}

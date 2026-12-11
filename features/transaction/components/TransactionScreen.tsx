@@ -121,7 +121,7 @@ export function TransactionScreen() {
           />
         ) : (
           <>
-            <p className="text-caption tabular-nums text-grayscale-600">
+            <p className="text-caption tabular-nums text-grayscale-700">
               총 {total.toLocaleString("ko-KR")}건
             </p>
 
@@ -132,7 +132,7 @@ export function TransactionScreen() {
                   <h2 className="text-title-xs text-grayscale-900">
                     {formatKoreanDate(group.date)}
                   </h2>
-                  <span className="text-caption tabular-nums text-grayscale-600">
+                  <span className="text-caption tabular-nums text-grayscale-700">
                     {formatSignedWon(group.total)}
                   </span>
                 </div>
@@ -148,7 +148,7 @@ export function TransactionScreen() {
             ))}
 
             {error ? (
-              <p className="text-body-md mt-4 text-center text-red" role="alert">
+              <p className="text-body-md mt-4 text-center text-red-text" role="alert">
                 {error}
               </p>
             ) : null}
@@ -164,7 +164,7 @@ export function TransactionScreen() {
                 {isLoadingMore ? "불러오는 중..." : "더보기"}
               </button>
             ) : (
-              <p className="text-caption mt-6 text-center text-grayscale-500">
+              <p className="text-caption mt-6 text-center text-grayscale-700">
                 모두 불러왔어요
               </p>
             )}
@@ -185,14 +185,14 @@ function TransactionRow({ item }: Readonly<{ item: TransactionItem }>) {
         <p className="text-title-xs truncate text-grayscale-1000">
           {transactionTitle(item)}
         </p>
-        <p className="text-caption mt-0.5 flex items-center gap-1.5 text-grayscale-600">
+        <p className="text-caption mt-0.5 flex items-center gap-1.5 text-grayscale-700">
           {category ? <span>{category}</span> : null}
           {/*
             자동 분류가 확실하지 않으면 카테고리를 감추는 대신 그 사실을 알린다.
             낮은 신뢰도를 확정된 것처럼 보여주면 잘못된 분류를 근거로 지출을 판단한다.
           */}
           {!isCategoryTrusted(item) ? (
-            <span className="text-grayscale-500">분류 확인 필요</span>
+            <span className="text-grayscale-700">분류 확인 필요</span>
           ) : null}
         </p>
       </div>
@@ -200,7 +200,7 @@ function TransactionRow({ item }: Readonly<{ item: TransactionItem }>) {
       {/* 수입만 초록으로 강조한다. 지출을 빨강으로 칠하면 평범한 소비가 전부 경고가 된다. */}
       <p
         className={`text-body-md tabular-nums shrink-0 ${
-          direction === "in" ? "text-green" : "text-grayscale-1000"
+          direction === "in" ? "text-green-text" : "text-grayscale-1000"
         }`}
       >
         {formatSignedWon(signedAmount(item))}

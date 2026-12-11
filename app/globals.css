@@ -4,7 +4,7 @@
   --grayscale-1000: #1e1e1e;
   --grayscale-900: #474747;
   --grayscale-800: #5b5b5b;
-  --grayscale-700: #707070;
+  --grayscale-700: #646464;
   --grayscale-600: #848484;
   --grayscale-500: #989898;
   --grayscale-400: #adadad;
@@ -25,6 +25,12 @@
   --red: #eb1818;
   --green: #20a940;
   --orange: #f96617;
+
+  /* 글자용 상태색. --red/--green/--orange 는 면·아이콘·차트용으로 남기고(배경 #fcfcfc 기준
+     대비 4.38 / 3.01 / 2.95), 글자에는 이 토큰을 쓴다 (AA 4.5:1 이상 — 5.42 / 5.52 / 5.78). */
+  --red-text: #d01212;
+  --green-text: #15772c;
+  --orange-text: #b23c00;
 
   /* 글자 배율. 시니어 사용자가 설정 화면에서 바꾸면 여기만 바뀌고 모든 타입 클래스가 함께 커진다.
      px 를 화면마다 고쳐 키우면 커지지 않는 곳이 반드시 남는다 (#134). */
@@ -60,6 +66,10 @@
   --color-red: #eb1818;
   --color-green: #20a940;
   --color-orange: #f96617;
+
+  --color-red-text: var(--red-text);
+  --color-green-text: var(--green-text);
+  --color-orange-text: var(--orange-text);
 
   --color-background: var(--background);
   --color-main-background: var(--main-background);

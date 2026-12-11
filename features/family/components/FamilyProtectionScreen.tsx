@@ -87,7 +87,7 @@ export function FamilyProtectionScreen() {
               <h2 className="text-title-sm text-grayscale-1000">
                 승인 대기
                 {pendingApprovals.length > 0 ? (
-                  <span className="text-body-md ml-1.5 text-orange">
+                  <span className="text-body-md ml-1.5 text-orange-text">
                     {pendingApprovals.length}
                   </span>
                 ) : null}
@@ -204,7 +204,7 @@ export function FamilyProtectionScreen() {
 
       {decisionError ? (
         <p
-          className="text-body-md px-6 pb-4 text-center text-red"
+          className="text-body-md px-6 pb-4 text-center text-red-text"
           role="alert"
         >
           {decisionError}
@@ -246,7 +246,7 @@ function PendingApprovalCard({
       </p>
 
       {remaining ? (
-        <p className="text-caption mt-2 text-orange">{remaining}</p>
+        <p className="text-caption mt-2 text-orange-text">{remaining}</p>
       ) : null}
 
       <div className="mt-4 flex gap-2">
@@ -280,7 +280,7 @@ function MyRequestRow({ approval }: Readonly<{ approval: TransferApproval }>) {
         <p className="text-title-sm tabular-nums text-grayscale-1000">
           {formatWon(approval.amount)}
         </p>
-        <p className="text-caption mt-0.5 truncate text-grayscale-600">
+        <p className="text-caption mt-0.5 truncate text-grayscale-700">
           {approval.toAccountMasked ?? "받는 계좌 정보 없음"}
         </p>
       </div>
@@ -297,9 +297,9 @@ const stateClassNames: Record<
   ReturnType<typeof classifyApproval>,
   string
 > = {
-  approved: "bg-green/10 text-green",
+  approved: "bg-green/10 text-green-text",
   expired: "bg-grayscale-100 text-grayscale-700",
-  pending: "bg-orange/10 text-orange",
+  pending: "bg-orange/10 text-orange-text",
   rejected: "bg-grayscale-100 text-grayscale-800",
 };
 
@@ -308,7 +308,7 @@ function AlertRow({ alert }: Readonly<{ alert: FamilyAlert }>) {
     <article className="rounded-2xl border border-grayscale-100 bg-background px-5 py-4">
       <p className="text-body-md text-grayscale-1000">{alert.message}</p>
       {alert.sentAt ? (
-        <p className="text-caption mt-1 text-grayscale-600">
+        <p className="text-caption mt-1 text-grayscale-700">
           {formatRelativeTime(alert.sentAt)}
         </p>
       ) : null}

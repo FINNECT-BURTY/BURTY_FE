@@ -121,7 +121,7 @@ export function BudgetScreen() {
 
             {actionError ? (
               <p
-                className="text-body-md mt-3 text-red"
+                className="text-body-md mt-3 text-red-text"
                 role="alert"
               >
                 {actionError}
@@ -190,7 +190,7 @@ function BudgetCard({
         <h2 className="text-title-sm min-w-0 truncate text-grayscale-1000">
           {label}
           {isTotalBudget(status) ? null : (
-            <span className="text-caption ml-1.5 text-grayscale-600">
+            <span className="text-caption ml-1.5 text-grayscale-700">
               카테고리
             </span>
           )}
@@ -198,10 +198,10 @@ function BudgetCard({
         <span
           className={`text-caption shrink-0 ${
             tone === "danger"
-              ? "text-red"
+              ? "text-red-text"
               : tone === "warning"
-                ? "text-orange"
-                : "text-grayscale-600"
+                ? "text-orange-text"
+                : "text-grayscale-700"
           }`}
         >
           {status.usagePercent}%
@@ -215,7 +215,7 @@ function BudgetCard({
       </p>
       <p
         className={`text-body-md mt-0.5 ${
-          status.exceeded ? "text-red" : "text-grayscale-700"
+          status.exceeded ? "text-red-text" : "text-grayscale-700"
         }`}
       >
         {status.exceeded

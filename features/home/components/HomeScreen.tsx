@@ -119,7 +119,7 @@ export function HomeScreen() {
                   {formatWon(spendable.perDay)}
                 </p>
                 {/* 이 숫자가 어디서 나왔는지 밝힌다. 근거 없는 금액은 따르지 않는다. */}
-                <p className="text-caption mt-1 text-grayscale-600">
+                <p className="text-caption mt-1 text-grayscale-700">
                   안전잔액을 뺀 {formatWon(spendable.usable)}을 남은{" "}
                   {spendable.remainingDays}일로 나눈 금액이에요
                 </p>
@@ -144,7 +144,7 @@ export function HomeScreen() {
                 </div>
               </>
             ) : (
-              <p className="text-body-md mt-1 text-grayscale-600">
+              <p className="text-body-md mt-1 text-grayscale-700">
                 계좌를 연결하면 오늘 쓸 수 있는 금액을 알려드려요
               </p>
             )}
@@ -207,7 +207,7 @@ export function HomeScreen() {
               ) : null}
             </div>
           ) : (
-            <p className="text-body-md mt-4 text-grayscale-600">
+            <p className="text-body-md mt-4 text-grayscale-700">
               아직 예측할 정보가 부족해요
             </p>
           )}
@@ -244,7 +244,7 @@ export function HomeScreen() {
                 {assets ? formatWon(assets.totalAsset) : "-"}
                 {assetState.kind === "linked" && assetState.partial ? (
                   // 일부 기관이 빠진 합계를 전체처럼 보여주지 않는다.
-                  <span className="text-caption ml-1 text-grayscale-600">
+                  <span className="text-caption ml-1 text-grayscale-700">
                     일부 기관 제외
                   </span>
                 ) : null}

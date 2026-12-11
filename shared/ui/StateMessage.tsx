@@ -24,7 +24,7 @@ export function EmptyState({
     >
       <p className="text-body-lg text-grayscale-800">{title}</p>
       {description ? (
-        <p className="text-body-md mt-1 text-grayscale-600">{description}</p>
+        <p className="text-body-md mt-1 text-grayscale-700">{description}</p>
       ) : null}
     </div>
   );
@@ -77,7 +77,7 @@ export function StaleNotice({
 }: Readonly<{ className?: string; onRetry?: () => void }>) {
   return (
     <p
-      className={`text-caption flex items-center gap-2 text-grayscale-600 ${className}`}
+      className={`text-caption flex items-center gap-2 text-grayscale-700 ${className}`}
       role="status"
     >
       <span>최신 정보를 불러오지 못했어요</span>

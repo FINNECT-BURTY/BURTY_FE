@@ -65,7 +65,7 @@ function AxisTick({
   return (
     <text
       className="chart-axis-tick"
-      fill={isRiskDate ? "var(--red)" : "var(--grayscale-700)"}
+      fill={isRiskDate ? "var(--red-text)" : "var(--grayscale-700)"}
       fontWeight={isRiskDate ? 600 : 400}
       textAnchor="middle"
       x={x}
@@ -174,7 +174,7 @@ export function AssetFlowChart({
       <div
         className={`${className} flex h-[148px] items-center justify-center rounded-xl bg-grayscale-100/50`}
       >
-        <p className="text-body-md text-grayscale-600">
+        <p className="text-body-md text-grayscale-700">
           예측할 잔액 정보가 아직 없어요
         </p>
       </div>

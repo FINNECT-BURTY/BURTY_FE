@@ -123,7 +123,7 @@ export function SolutionResolveScreen() {
               변경 후 잔액을 여기서 계산하지 않는다. 예측은 서버가 다시 만들어야
               하는 값이고, 화면에서 임의로 더해 보여주면 실제와 어긋난다.
             */}
-            <p className="text-caption mt-2 text-grayscale-600">
+            <p className="text-caption mt-2 text-grayscale-700">
               반영된 예측은 자산 화면에서 확인할 수 있어요
             </p>
           </article>
@@ -200,7 +200,7 @@ export function SolutionResolveScreen() {
 
       {executeError ? (
         <p
-          className="text-body-md px-6 pb-2 text-center text-red"
+          className="text-body-md px-6 pb-2 text-center text-red-text"
           role="alert"
         >
           {executeError}

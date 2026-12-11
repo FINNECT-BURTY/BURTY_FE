@@ -53,7 +53,7 @@ export function MockConsentScreen() {
         <>
           <h1 className="text-title-lg mt-4">
             {institutionName(orgCode ?? "")}
-            <span className="text-title-md text-grayscale-600"> (모의)</span>
+            <span className="text-title-md text-grayscale-700"> (모의)</span>
           </h1>
           <p className="text-body-md mt-2 text-grayscale-800">
             버티가 다음 정보의 전송을 요청해요
@@ -70,7 +70,7 @@ export function MockConsentScreen() {
             ))}
           </ul>
 
-          <p className="text-caption mt-4 text-grayscale-600">
+          <p className="text-caption mt-4 text-grayscale-700">
             실제 은행에 연결되지 않아요. 동의하면 모의 계좌와 거래내역이 연결돼요.
           </p>
 

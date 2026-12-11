@@ -19,10 +19,10 @@ import { EmptyState, StaleNotice } from "@/shared/ui/StateMessage";
 
 /** 상태 배지 색. 결과가 정해지지 않은 건을 성공·실패 어느 쪽으로도 물들이지 않는다. */
 const outcomeToneClassNames: Record<TransferOutcome, string> = {
-  completed: "bg-green/10 text-green",
+  completed: "bg-green/10 text-green-text",
   pending: "bg-grayscale-100 text-grayscale-800",
-  rejected: "bg-red/10 text-red",
-  unknown: "bg-orange/10 text-orange",
+  rejected: "bg-red/10 text-red-text",
+  unknown: "bg-orange/10 text-orange-text",
 };
 
 export function TransferScreen() {
@@ -53,7 +53,7 @@ export function TransferScreen() {
               {limit ? formatWon(limit.limit) : "-"}
             </p>
           )}
-          <p className="text-caption mt-2 text-grayscale-600">
+          <p className="text-caption mt-2 text-grayscale-700">
             한도는 마이페이지에서 바꿀 수 있어요
           </p>
         </section>
@@ -117,7 +117,7 @@ function TransferRow({ transfer }: Readonly<{ transfer: Transfer }>) {
           {transfer.transferId}
         </p>
         {transfer.familyNotified ? (
-          <p className="text-caption mt-0.5 text-grayscale-600">보호자에게 알림</p>
+          <p className="text-caption mt-0.5 text-grayscale-700">보호자에게 알림</p>
         ) : null}
       </div>
 

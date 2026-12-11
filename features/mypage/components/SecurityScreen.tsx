@@ -83,7 +83,7 @@ export function SecurityScreen() {
                   <p className="text-title-sm truncate text-grayscale-1000">
                     {deviceLabel(device)}
                   </p>
-                  <p className="text-caption mt-0.5 text-grayscale-600">
+                  <p className="text-caption mt-0.5 text-grayscale-700">
                     {device.lastSeenAt
                       ? `마지막 접속 ${formatRelativeTime(device.lastSeenAt)}`
                       : "접속 기록 없음"}
@@ -92,7 +92,7 @@ export function SecurityScreen() {
 
                 {/* 신뢰 기기는 단계 인증을 건너뛸 수 있어, 사용자가 알아볼 수 있어야 한다. */}
                 {device.trusted ? (
-                  <span className="text-caption shrink-0 rounded-full bg-green/10 px-2.5 py-1 text-green">
+                  <span className="text-caption shrink-0 rounded-full bg-green/10 px-2.5 py-1 text-green-text">
                     신뢰 기기
                   </span>
                 ) : null}
@@ -105,7 +105,7 @@ export function SecurityScreen() {
       <section className={devices.length > 0 ? "mt-6" : undefined}>
         <h2 className="text-title-sm text-grayscale-1000">
           로그인 세션
-          <span className="text-body-md ml-1.5 text-grayscale-600">
+          <span className="text-body-md ml-1.5 text-grayscale-700">
             {sessions.length}
           </span>
         </h2>
@@ -115,7 +115,7 @@ export function SecurityScreen() {
         </p>
 
         <button
-          className="text-title-sm mt-4 h-13 w-full rounded-2xl border border-red/30 text-red active:bg-red/5"
+          className="text-title-sm mt-4 h-13 w-full rounded-2xl border border-red/30 text-red-text active:bg-red/5"
           onClick={() => {
             setRevokeError(null);
             setIsConfirmOpen(true);
@@ -127,7 +127,7 @@ export function SecurityScreen() {
       </section>
 
       {revokeError ? (
-        <p className="text-body-md mt-4 text-red" role="alert">
+        <p className="text-body-md mt-4 text-red-text" role="alert">
           {revokeError}
         </p>
       ) : null}

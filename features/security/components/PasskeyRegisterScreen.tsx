@@ -111,7 +111,7 @@ export function PasskeyRegisterScreen() {
         ) : null}
 
         {error ? (
-          <p className="text-body-md mt-4 text-red" role="alert">
+          <p className="text-body-md mt-4 text-red-text" role="alert">
             {error}
           </p>
         ) : null}
@@ -148,7 +148,7 @@ function PasskeyDone({ onDone }: Readonly<{ onDone: () => void }>) {
           src="/icons/main/money.svg"
           width={48}
         />
-        <h1 className="text-title-lg mt-4 text-green">패스키를 등록했어요</h1>
+        <h1 className="text-title-lg mt-4 text-green-text">패스키를 등록했어요</h1>
         <p className="text-body-lg mt-2 text-grayscale-900">
           이제 이체할 때 이 기기로 본인 확인을 할 수 있어요
         </p>
